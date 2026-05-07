@@ -1,0 +1,34 @@
+class Animal {
+
+    void sound() {
+        System.out.println("Animal makes sound");
+    }
+
+    void eat() {
+        System.out.println("Animal is eating");
+    }
+}
+
+// Subclass inheriting superclass
+class Dog extends Animal {
+
+    void bark() {
+        System.out.println("Dog is barking");
+    }
+}
+
+public class Main {
+
+    public static void main(String args[]) {
+
+        // Creating object of subclass
+        Dog d = new Dog();
+
+        // Calling superclass methods
+        d.sound();
+        d.eat();
+
+        // Calling subclass method
+        d.bark();
+    }
+}
